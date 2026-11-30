@@ -1,0 +1,32 @@
+[
+  {
+    "theme": "Customer Support",
+    "quote": "i know there are issues with banks so i requested for specifics as to where my money is stuck.",
+    "sentiment": "neutral",
+    "source_review_id": "a99d3bbf069a"
+  },
+  {
+    "theme": "Positive App Experience",
+    "quote": "pls bring the bar replay feature. it would be helpful . also the brokerage charges needs to be reduced . it is like 50-60 ruppes pdr trade which is insane . other than this the app is good.",
+    "sentiment": "neutral",
+    "source_review_id": "734e03d55d61"
+  },
+  {
+    "theme": "Simple Navigation Experience",
+    "quote": "this app is very best for trading and mutual fund",
+    "sentiment": "positive",
+    "source_review_id": "426668aec87f"
+  },
+  {
+    "theme": "Positive App Experience Detail",
+    "quote": "very good groww application. i enjoy with this app.",
+    "sentiment": "positive",
+    "source_review_id": "f295cd422970"
+  },
+  {
+    "theme": "Customer Support Detail 2",
+    "quote": "this app is very bad. any time network issue , oder place network issue otherwise my network is good but when i place my order in this app then i got network issue",
+    "sentiment": "negative",
+    "source_review_id": "8ae3f73b6a8d"
+  }
+]

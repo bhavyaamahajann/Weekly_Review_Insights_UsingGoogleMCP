@@ -1,25 +1,25 @@
 # Groww — Weekly Product Review Pulse & Fee Explainer
 
-**Report Period:** 2026-W46
-**Generated Date:** 2026-11-09 10:03:04 UTC
+**Report Period:** 2026-W49
+**Generated Date:** 2026-11-30 12:01:25 UTC
 
 ---
 
 ## Part A — Weekly Product Pulse
 
 ### Top Themes
-1. High Brokerage Fees (155 reviews)
-2. App Stability Issues (123 reviews)
-3. User Friendly Interface (114 reviews)
-4. Positive App Experience (110 reviews)
-5. Positive App Experience Detail (100 reviews)
+1. Customer Support (166 reviews)
+2. Positive App Experience (114 reviews)
+3. Simple Navigation Experience (113 reviews)
+4. Positive App Experience Detail (106 reviews)
+5. Customer Support Detail 2 (101 reviews)
 
 ### Real User Quotes
-- **Theme 'High Brokerage Fees':** "very bad experience worst customer service can't show my investment properly which i've dinner through their app only."
-- **Theme 'App Stability Issues':** "it happen second time , on nifty last expire day i lost 30000 , due to this app crash , help me."
-- **Theme 'User Friendly Interface':** "i had a great experience with groww. the app is user-friendly, easy to navigate, and makes investing in stocks and mutual funds convenient. great platform for investors!"
-- **Theme 'Positive App Experience':** "the app frequently freezes or stops working during live market hours, especially when i need to exit a position urgently."
-- **Theme 'Positive App Experience Detail':** "good experience in day by day it's good app"
+- **Theme 'Customer Support':** "i know there are issues with banks so i requested for specifics as to where my money is stuck."
+- **Theme 'Positive App Experience':** "pls bring the bar replay feature. it would be helpful . also the brokerage charges needs to be reduced . it is like 50-60 ruppes pdr trade which is insane . other than this the app is good."
+- **Theme 'Simple Navigation Experience':** "this app is very best for trading and mutual fund"
+- **Theme 'Positive App Experience Detail':** "very good groww application. i enjoy with this app."
+- **Theme 'Customer Support Detail 2':** "this app is very bad. any time network issue , oder place network issue otherwise my network is good but when i place my order in this app then i got network issue"
 
 ### Weekly Summary
 Groww users experienced significant friction this week, highlighting critical issues with limit order executions and app performance stability. A recurring grievance is that limit orders are executed as market orders, triggering stop losses prematurely. App performance has also deteriorated, leading some users to uninstall. On the positive side, investors appreciate the investment tools and interface ease.
