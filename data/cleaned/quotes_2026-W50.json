@@ -1,0 +1,32 @@
+[
+  {
+    "theme": "Customer Support",
+    "quote": "i know there are issues with banks so i requested for specifics as to where my money is stuck.",
+    "sentiment": "neutral",
+    "source_review_id": "a99d3bbf069a"
+  },
+  {
+    "theme": "App Stability Issues",
+    "quote": "it happen second time , on nifty last expire day i lost 30000 , due to this app crash , help me.",
+    "sentiment": "negative",
+    "source_review_id": "1774c6352aff"
+  },
+  {
+    "theme": "User Friendly Interface",
+    "quote": "this app is very best for trading and mutual fund",
+    "sentiment": "positive",
+    "source_review_id": "426668aec87f"
+  },
+  {
+    "theme": "Positive App Experience",
+    "quote": "this app is very good and very useful",
+    "sentiment": "positive",
+    "source_review_id": "6cc998cb0529"
+  },
+  {
+    "theme": "Simple Navigation Experience",
+    "quote": "a great app for managing investments.",
+    "sentiment": "positive",
+    "source_review_id": "c412bc38b5e5"
+  }
+]
